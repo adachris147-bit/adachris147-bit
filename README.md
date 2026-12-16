@@ -1,34 +1,25 @@
-
-\<!-- ========================================================= -->
-
-\<!--                    PROFILE BANNER                         -->
-
-\<!-- ========================================================= -->
-
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/adachris147-bit/adachris147-bit/main/Cybersecurity%20Tech%20Enthusiast%20Banner.png](https://raw.githubusercontent.com/adachris147-bit/adachris147-bit/main/Cybersecurity%20Tech%20Enthusiast%20Banner.png)" width="100%" alt="Ada Chris - Cybersecurity Tech Enthusiast Banner"/>
+&#x20;\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/adachris147-bit/adachris147-bit/main/Cybersecurity%20Tech%20Enthusiast%20Banner.png](https://raw.githubusercontent.com/adachris147-bit/adachris147-bit/main/Cybersecurity%20Tech%20Enthusiast%20Banner.png)" width="100%" alt="Ada Chris Cybersecurity Banner">
 \</p>
 
 \<h1 align="center">Hi 👋, I'm Ada Chris\</h1>
 
-\<h3 align="center">
-Cybersecurity Analyst • AI Enthusiast • Tech Educator • Community Leader
-\</h3>
+\<h3 align="center">Cybersecurity Analyst • AI Enthusiast • Tech Educator • Community Leader\</h3>
 
 \<p align="center">
 &#x20; \<a href="[https://www.linkedin.com/in/egwudennis](https://www.linkedin.com/in/egwudennis)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
 &#x20; \</a>
 &#x20; \<a href="mailto\:ekekeziedavid05\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email">
 &#x20; \</a>
 &#x20; \<a href="[https://github.com/adachris147-bit](https://github.com/adachris147-bit)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
 &#x20; \</a>
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Cybersecurity+Analyst;SOC+Analyst;Ethical+Hacker;Tech+Mentor;Community+Manager;AI+Enthusiast;Empowering+the+Next+Generation+of+Tech+Professionals](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00C2FF\&center=true\&vCenter=true\&width=700\&lines=Cybersecurity+Analyst;SOC+Analyst;Ethical+Hacker;Tech+Mentor;Community+Manager;AI+Enthusiast;Empowering+the+Next+Generation+of+Tech+Professionals)" alt="Typing SVG"/>
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=750&lines=Cybersecurity+Analyst;SOC+Analyst;Ethical+Hacker;Tech+Mentor;Community+Manager;AI+Enthusiast;Empowering+the+Next+Generation+of+Tech+Professionals](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00C2FF\&center=true\&vCenter=true\&width=750\&lines=Cybersecurity+Analyst;SOC+Analyst;Ethical+Hacker;Tech+Mentor;Community+Manager;AI+Enthusiast;Empowering+the+Next+Generation+of+Tech+Professionals)" alt="Professional Skills Typing Animation">
 \</p>
 
 ---
@@ -63,7 +54,7 @@ Current Focus:
   - Security Automation
   - Digital Literacy
   - Artificial Intelligence
-  - Open Source Projects
+  - Open Source
 
 Communities:
   - MindTheGap Anambra
@@ -93,90 +84,79 @@ Mission:
 
 # 💻 Tech Stack & Tools
 
-Technologies, platforms, and tools I work with, explore, and continuously develop my skills in.
-
 ## 🛡️ Cybersecurity & Security Operations
 
 **Technical Environment**
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=kali,linux,bash,docker,git,github,vscode](https://skillicons.dev/icons?i=kali,linux,bash,docker,git,github,vscode)"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=kali,linux,bash,docker,git,github,vscode](https://skillicons.dev/icons?i=kali,linux,bash,docker,git,github,vscode)" alt="Cybersecurity Technologies">
 \</p>
 
 **Security Tools**
 
 \<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/Nmap-00599C?style=for-the-badge](https://img.shields.io/badge/Nmap-00599C?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Nikto-red?style=for-the-badge](https://img.shields.io/badge/Nikto-red?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SQLMap-yellow?style=for-the-badge](https://img.shields.io/badge/SQLMap-yellow?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Hydra-green?style=for-the-badge](https://img.shields.io/badge/Hydra-green?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/John%20The%20Ripper-black?style=for-the-badge](https://img.shields.io/badge/John%20The%20Ripper-black?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Aircrack--ng-blue?style=for-the-badge](https://img.shields.io/badge/Aircrack--ng-blue?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Nmap-00599C?style=for-the-badge](https://img.shields.io/badge/Nmap-00599C?style=for-the-badge)" alt="Nmap">
+&#x20; \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" alt="Wireshark">
+&#x20; \<img src="[https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge)" alt="Metasploit">
+&#x20; \<img src="[https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge)" alt="Burp Suite">
+&#x20; \<img src="[https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge)" alt="OWASP ZAP">
+&#x20; \<img src="[https://img.shields.io/badge/Nikto-red?style=for-the-badge](https://img.shields.io/badge/Nikto-red?style=for-the-badge)" alt="Nikto">
+&#x20; \<img src="[https://img.shields.io/badge/SQLMap-yellow?style=for-the-badge](https://img.shields.io/badge/SQLMap-yellow?style=for-the-badge)" alt="SQLMap">
+&#x20; \<img src="[https://img.shields.io/badge/Hydra-green?style=for-the-badge](https://img.shields.io/badge/Hydra-green?style=for-the-badge)" alt="Hydra">
+&#x20; \<img src="[https://img.shields.io/badge/John%20The%20Ripper-black?style=for-the-badge](https://img.shields.io/badge/John%20The%20Ripper-black?style=for-the-badge)" alt="John the Ripper">
+&#x20; \<img src="[https://img.shields.io/badge/Aircrack--ng-blue?style=for-the-badge](https://img.shields.io/badge/Aircrack--ng-blue?style=for-the-badge)" alt="Aircrack-ng">
 \</p>
 
 ## 🌐 Networking
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,ubuntu](https://skillicons.dev/icons?i=linux,ubuntu)"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=linux,ubuntu](https://skillicons.dev/icons?i=linux,ubuntu)" alt="Networking Technologies">
 \</p>
 
 \<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/TCP%2FIP-blue?style=for-the-badge](https://img.shields.io/badge/TCP%2FIP-blue?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/DNS-success?style=for-the-badge](https://img.shields.io/badge/DNS-success?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/DHCP-orange?style=for-the-badge](https://img.shields.io/badge/DHCP-orange?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/HTTP-informational?style=for-the-badge](https://img.shields.io/badge/HTTP-informational?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/HTTPS-success?style=for-the-badge](https://img.shields.io/badge/HTTPS-success?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SSH-black?style=for-the-badge](https://img.shields.io/badge/SSH-black?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/FTP-red?style=for-the-badge](https://img.shields.io/badge/FTP-red?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/VPN-blueviolet?style=for-the-badge](https://img.shields.io/badge/VPN-blueviolet?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/TCP%2FIP-blue?style=for-the-badge](https://img.shields.io/badge/TCP%2FIP-blue?style=for-the-badge)" alt="TCP/IP">
+&#x20; \<img src="[https://img.shields.io/badge/DNS-success?style=for-the-badge](https://img.shields.io/badge/DNS-success?style=for-the-badge)" alt="DNS">
+&#x20; \<img src="[https://img.shields.io/badge/DHCP-orange?style=for-the-badge](https://img.shields.io/badge/DHCP-orange?style=for-the-badge)" alt="DHCP">
+&#x20; \<img src="[https://img.shields.io/badge/HTTP-informational?style=for-the-badge](https://img.shields.io/badge/HTTP-informational?style=for-the-badge)" alt="HTTP">
+&#x20; \<img src="[https://img.shields.io/badge/HTTPS-success?style=for-the-badge](https://img.shields.io/badge/HTTPS-success?style=for-the-badge)" alt="HTTPS">
+&#x20; \<img src="[https://img.shields.io/badge/SSH-black?style=for-the-badge](https://img.shields.io/badge/SSH-black?style=for-the-badge)" alt="SSH">
+&#x20; \<img src="[https://img.shields.io/badge/FTP-red?style=for-the-badge](https://img.shields.io/badge/FTP-red?style=for-the-badge)" alt="FTP">
+&#x20; \<img src="[https://img.shields.io/badge/VPN-blueviolet?style=for-the-badge](https://img.shields.io/badge/VPN-blueviolet?style=for-the-badge)" alt="VPN">
 \</p>
 
 ## 👨🏾‍💻 Programming & Scripting
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,bash,html,css,javascript,mysql](https://skillicons.dev/icons?i=python,bash,html,css,javascript,mysql)"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,bash,html,css,javascript,mysql](https://skillicons.dev/icons?i=python,bash,html,css,javascript,mysql)" alt="Programming Languages">
 \</p>
 
 ## ☁️ Cloud & DevOps
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,github,git,linux](https://skillicons.dev/icons?i=docker,github,git,linux)"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,github,git,linux](https://skillicons.dev/icons?i=docker,github,git,linux)" alt="Cloud and DevOps Tools">
 \</p>
 
 ## 🤖 Artificial Intelligence
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Prompt%20Engineering-000000?style=for-the-badge](https://img.shields.io/badge/Prompt%20Engineering-000000?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Microsoft%20Copilot-0078D4?style=for-the-badge&logo=microsoft&logoColor=white](https://img.shields.io/badge/Microsoft%20Copilot-0078D4?style=for-the-badge\&logo=microsoft\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge)"/>
-\</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)" alt="OpenAI">   \<img src="[https://img.shields.io/badge/Prompt%20Engineering-000000?style=for-the-badge](https://img.shields.io/badge/Prompt%20Engineering-000000?style=for-the-badge)" alt="Prompt Engineering">   \<img src="[https://img.shields.io/badge/Microsoft%20Copilot-0078D4?style=for-the-badge&logo=microsoft&logoColor=white](https://img.shields.io/badge/Microsoft%20Copilot-0078D4?style=for-the-badge\&logo=microsoft\&logoColor=white)" alt="Microsoft Copilot">   \<img src="[https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge)" alt="Generative AI"> \</p>
 
 ## ⚙️ Operating Systems
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,kali,ubuntu,windows](https://skillicons.dev/icons?i=linux,kali,ubuntu,windows)"/>
-\</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=linux,kali,ubuntu,windows](https://skillicons.dev/icons?i=linux,kali,ubuntu,windows)" alt="Operating Systems"> \</p>
 
 ## 🛠️ Development & Productivity Tools
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,markdown](https://skillicons.dev/icons?i=git,github,vscode,markdown)"/>
-\</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,markdown](https://skillicons.dev/icons?i=git,github,vscode,markdown)" alt="Development Tools"> \</p>
 
 ## 📚 Currently Learning & Exploring
 
 \<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/Cloud%20Security-0052CC?style=for-the-badge](https://img.shields.io/badge/Cloud%20Security-0052CC?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Threat%20Hunting-red?style=for-the-badge](https://img.shields.io/badge/Threat%20Hunting-red?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Digital%20Forensics-blue?style=for-the-badge](https://img.shields.io/badge/Digital%20Forensics-blue?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SOC%20Operations-success?style=for-the-badge](https://img.shields.io/badge/SOC%20Operations-success?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Security%20Automation-black?style=for-the-badge](https://img.shields.io/badge/Security%20Automation-black?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/AI%20for%20Cybersecurity-purple?style=for-the-badge](https://img.shields.io/badge/AI%20for%20Cybersecurity-purple?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Cloud%20Security-0052CC?style=for-the-badge](https://img.shields.io/badge/Cloud%20Security-0052CC?style=for-the-badge)" alt="Cloud Security">
+&#x20; \<img src="[https://img.shields.io/badge/Threat%20Hunting-red?style=for-the-badge](https://img.shields.io/badge/Threat%20Hunting-red?style=for-the-badge)" alt="Threat Hunting">
+&#x20; \<img src="[https://img.shields.io/badge/Digital%20Forensics-blue?style=for-the-badge](https://img.shields.io/badge/Digital%20Forensics-blue?style=for-the-badge)" alt="Digital Forensics">
+&#x20; \<img src="[https://img.shields.io/badge/SOC%20Operations-success?style=for-the-badge](https://img.shields.io/badge/SOC%20Operations-success?style=for-the-badge)" alt="SOC Operations">
+&#x20; \<img src="[https://img.shields.io/badge/Security%20Automation-black?style=for-the-badge](https://img.shields.io/badge/Security%20Automation-black?style=for-the-badge)" alt="Security Automation">
+&#x20; \<img src="[https://img.shields.io/badge/AI%20for%20Cybersecurity-purple?style=for-the-badge](https://img.shields.io/badge/AI%20for%20Cybersecurity-purple?style=for-the-badge)" alt="AI for Cybersecurity">
 \</p>
 
 ---
@@ -203,43 +183,27 @@ Committed to continuous learning and professional development across cybersecuri
 
 ## 🔐 Cybersecurity
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/Google-Google%20Cybersecurity%20Professional%20Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Google-Google%20Cybersecurity%20Professional%20Certificate-4285F4?style=for-the-badge\&logo=google\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Cisco-CyberOps%20Associate-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-CyberOps%20Associate-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Cisco-Certified%20Network%20Technician-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-Certified%20Network%20Technician-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Cisco-Ethical%20Hacker-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-Ethical%20Hacker-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)"/>
-\</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/Google-Google%20Cybersecurity%20Professional%20Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Google-Google%20Cybersecurity%20Professional%20Certificate-4285F4?style=for-the-badge\&logo=google\&logoColor=white)" alt="Google Cybersecurity Professional Certificate">   \<img src="[https://img.shields.io/badge/Cisco-CyberOps%20Associate-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-CyberOps%20Associate-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)" alt="Cisco CyberOps Associate">   \<img src="[https://img.shields.io/badge/Cisco-Certified%20Network%20Technician-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-Certified%20Network%20Technician-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)" alt="Cisco Certified Network Technician">   \<img src="[https://img.shields.io/badge/Cisco-Ethical%20Hacker-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-Ethical%20Hacker-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)" alt="Cisco Ethical Hacker"> \</p>
 
 ## 🐧 Linux
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/NDG-Linux%20Essentials-1793D1?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/NDG-Linux%20Essentials-1793D1?style=for-the-badge\&logo=linux\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Cisco-Linux%20Essentials-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-Linux%20Essentials-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)"/>
-\</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/NDG-Linux%20Essentials-1793D1?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/NDG-Linux%20Essentials-1793D1?style=for-the-badge\&logo=linux\&logoColor=white)" alt="NDG Linux Essentials">   \<img src="[https://img.shields.io/badge/Cisco-Linux%20Essentials-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-Linux%20Essentials-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)" alt="Cisco Linux Essentials"> \</p>
 
 ## 🤖 Artificial Intelligence
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/ALX-AI%20Career%20Essentials-0A66C2?style=for-the-badge](https://img.shields.io/badge/ALX-AI%20Career%20Essentials-0A66C2?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Microsoft-AI%20Skills-5E5E5E?style=for-the-badge&logo=microsoft](https://img.shields.io/badge/Microsoft-AI%20Skills-5E5E5E?style=for-the-badge\&logo=microsoft)"/>
-\</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/ALX-AI%20Career%20Essentials-0A66C2?style=for-the-badge](https://img.shields.io/badge/ALX-AI%20Career%20Essentials-0A66C2?style=for-the-badge)" alt="ALX AI Career Essentials">   \<img src="[https://img.shields.io/badge/Microsoft-AI%20Skills-5E5E5E?style=for-the-badge&logo=microsoft](https://img.shields.io/badge/Microsoft-AI%20Skills-5E5E5E?style=for-the-badge\&logo=microsoft)" alt="Microsoft AI Skills"> \</p>
 
 ## 💼 Professional Development
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/ALX-Virtual%20Assistant-000000?style=for-the-badge](https://img.shields.io/badge/ALX-Virtual%20Assistant-000000?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/HSE-Level%201-success?style=for-the-badge](https://img.shields.io/badge/HSE-Level%201-success?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/HSE-Level%202-yellow?style=for-the-badge](https://img.shields.io/badge/HSE-Level%202-yellow?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/HSE-Level%203-red?style=for-the-badge](https://img.shields.io/badge/HSE-Level%203-red?style=for-the-badge)"/>
-\</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/ALX-Virtual%20Assistant-000000?style=for-the-badge](https://img.shields.io/badge/ALX-Virtual%20Assistant-000000?style=for-the-badge)" alt="ALX Virtual Assistant">   \<img src="[https://img.shields.io/badge/HSE-Level%201-success?style=for-the-badge](https://img.shields.io/badge/HSE-Level%201-success?style=for-the-badge)" alt="HSE Level 1">   \<img src="[https://img.shields.io/badge/HSE-Level%202-yellow?style=for-the-badge](https://img.shields.io/badge/HSE-Level%202-yellow?style=for-the-badge)" alt="HSE Level 2">   \<img src="[https://img.shields.io/badge/HSE-Level%203-red?style=for-the-badge](https://img.shields.io/badge/HSE-Level%203-red?style=for-the-badge)" alt="HSE Level 3"> \</p>
 
 ## 🌍 Professional Memberships & Communities
 
 \<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/ICANN-Anti--Phishing%20Volunteer-0052CC?style=for-the-badge](https://img.shields.io/badge/ICANN-Anti--Phishing%20Volunteer-0052CC?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Cisco-Networking%20Academy-1BA0D7?style=for-the-badge&logo=cisco](https://img.shields.io/badge/Cisco-Networking%20Academy-1BA0D7?style=for-the-badge\&logo=cisco)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MindTheGap-Anambra%20Community%20Manager-6C63FF?style=for-the-badge](https://img.shields.io/badge/MindTheGap-Anambra%20Community%20Manager-6C63FF?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Webstack-Director%20of%20Training-0B8457?style=for-the-badge](https://img.shields.io/badge/Webstack-Director%20of%20Training-0B8457?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/ICANN-Anti--Phishing%20Volunteer-0052CC?style=for-the-badge](https://img.shields.io/badge/ICANN-Anti--Phishing%20Volunteer-0052CC?style=for-the-badge)" alt="ICANN Anti-Phishing Volunteer">
+&#x20; \<img src="[https://img.shields.io/badge/Cisco-Networking%20Academy-1BA0D7?style=for-the-badge&logo=cisco](https://img.shields.io/badge/Cisco-Networking%20Academy-1BA0D7?style=for-the-badge\&logo=cisco)" alt="Cisco Networking Academy">
+&#x20; \<img src="[https://img.shields.io/badge/MindTheGap-Anambra%20Community%20Manager-6C63FF?style=for-the-badge](https://img.shields.io/badge/MindTheGap-Anambra%20Community%20Manager-6C63FF?style=for-the-badge)" alt="MindTheGap Anambra">
+&#x20; \<img src="[https://img.shields.io/badge/Webstack-Director%20of%20Training-0B8457?style=for-the-badge](https://img.shields.io/badge/Webstack-Director%20of%20Training-0B8457?style=for-the-badge)" alt="Webstack ICT Global">
 \</p>
 
 ---
@@ -273,10 +237,6 @@ Continuous learning is an essential part of my professional journey.
 ---
 
 # 🚀 Currently Working On
-
-I'm continuously building, experimenting, teaching, and contributing to technology-focused projects.
-
-My current activities include:
 
 - 🔐 Building practical cybersecurity labs and hands-on projects.
 - 🛡️ Training and mentoring aspiring cybersecurity professionals.
@@ -335,14 +295,30 @@ I'm always interested in connecting with cybersecurity professionals, technology
 
 Whether it's cybersecurity collaboration, AI innovation, technical mentorship, community development, or knowledge sharing, I'm open to meaningful connections.
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/egwudennis](https://www.linkedin.com/in/egwudennis)">     \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>   \</a>   \<a href="mailto\:ekekeziedavid05\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Send%20Me%20a%20Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Send%20Me%20a%20Message-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/adachris147-bit](https://github.com/adachris147-bit)">     \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/egwudennis](https://www.linkedin.com/in/egwudennis)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+&#x20; \</a>
+&#x20; \<a href="mailto\:ekekeziedavid05\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Send%20Me%20a%20Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Send%20Me%20a%20Message-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email">
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/adachris147-bit](https://github.com/adachris147-bit)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
+&#x20; \</a>
+\</p>
 
 ---
 
-\<h3 align="center">   💡 Learn. Build. Secure. Inspire. \</h3>
+\<h3 align="center">💡 Learn. Build. Secure. Inspire.\</h3>
 
-\<p align="center">   \<i>Empowering people through cybersecurity, artificial intelligence, and practical technology education.\</i> \</p>
+\<p align="center">
+&#x20; \<i>Empowering people through cybersecurity, artificial intelligence, and practical technology education.\</i>
+\</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=adachris147-bit&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=adachris147-bit\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile views"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=adachris147-bit&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=adachris147-bit\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views">
+\</p>
 
-\<p align="center">   \<b>© Ekekezie David | Cybersecurity • AI • Technology Education\</b> \</p>
+\<p align="center">
+&#x20; \<b>© Ekekezie David | Cybersecurity • AI • Technology Education\</b>
+\</p>
